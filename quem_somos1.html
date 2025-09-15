@@ -16,28 +16,35 @@
   <body>
     <header>
      <nav class="navbar navbar-expand-lg" style="background-color: rgb(16, 14, 63);">
-        <div class="container-fluid">
-<img src="IMAGEM/CIM0.jpeg" class="img-thumbnail" alt="..." style="
-    width: 99.6px;
-    height: 99.6px;
-    padding-top: 0px;
-    padding-bottom: 0px;
-    padding-right: 0px;
-    padding-left: 0px;
-    ">
-    <a class="navbar-brand text-white" href="index1.html">|  CENTRO DE INFORMAÇÃO DE MEDICAMENTOS</a>
-    <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+  <div class="container-fluid d-flex align-items-center justify-content-between flex-wrap py-3">
+
+    <!-- Logo + Texto (sempre na mesma linha) -->
+    <div class="d-flex align-items-center flex-nowrap me-3" style="min-width: 0;">
+      <img src="IMAGEM/CIM0.jpeg" class="img-thumbnail me-3" alt="Logo CIM"
+        style="width: 100px; height: 100px; padding: 0;">
+      <a class="navbar-brand text-white titulo-responsivo m-0" href="index1.html">
+        CENTRO DE INFORMAÇÃO DE MEDICAMENTOS
+      </a>
+    </div>
+
+    <!-- Botão hamburguer -->
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="navbar-collapse collapse" id="navbarNavAltMarkup" style="">
-      <div class="navbar-nav">
-        <a class="nav-link active text-white" aria-current="page" href="#"></a>
-        <a class="nav-link text-white" href="projetos1.html">Projetos</a>
-        <a class="nav-link text-white" href="quem_somos1.html">Quem somos?</a>
-      </div>
-    </div>
+
+    <!-- Itens do menu -->
+    <div class="collapse navbar-collapse justify-content-end text-end mt-2 mt-lg-0" id="navbarNavAltMarkup">
+  <div class="navbar-nav ms-auto">
+    <a class="nav-link text-white" href="projetos1.html">Projetos</a>
+    <a class="nav-link text-white" href="quem_somos1.html">Quem somos?</a>
+  </div>
+</div>
+
+
   </div>
 </nav>
+
   </button>
 </div>
 <div class="accordion" id="accordionPanelsStayOpenExample">
